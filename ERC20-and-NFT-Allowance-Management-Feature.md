@@ -55,6 +55,7 @@ The goal of this feature is to provide users with an easy-to-use interface to ma
 ## Future Enhancements
 
 1. Add filtering options to allow users to filter the list based on specific criteria such as token type, allowance type, allowed spender, or contract address.
+2. Edit the allowance amount with an edit button next to the allowance.
 
 ## Conclusion
 
